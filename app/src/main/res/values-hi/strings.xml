@@ -1,0 +1,208 @@
+<resources>
+    <string name="app_name">King Classes</string>
+    <string name="app_tagline">लाइव वीडियो टेस्ट, ऑफलाइन नोट्स और मेंटर Q&amp;A के साथ हर लक्ष्य पाएं</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_title">King Classes में आपका स्वागत है</string>
+    <string name="auth_welcome_subtitle">दैनिक अध्ययन प्रगति ट्रैक करें, फ्री और प्रीमियम कोर्स लें, लाइव वीडियो टेस्ट रिकॉर्ड करें और ऑफलाइन पढ़ें।</string>
+    <string name="auth_google_button">Google से साइन इन करें</string>
+    <string name="auth_guest_button">गेस्ट के रूप में जारी रखें</string>
+    <string name="guest_mode_badge">गेस्ट मोड • केवल लोकल</string>
+    <string name="guest_sync_cta">सिंक करने के लिए Google से साइन इन करें</string>
+    <string name="guest_forum_notice">आप गेस्ट के रूप में देख रहे हैं। कम्युनिटी फ़ोरम में पोस्ट या उत्तर देने के लिए Google से साइन इन करें।</string>
+    <string name="auth_signing_in">साइन इन हो रहा है…</string>
+    <string name="auth_feature_tracker">दैनिक अध्ययन ट्रैकर और फ़ोकस टाइमर</string>
+    <string name="auth_feature_video">लाइव वीडियो रिकॉर्डर और प्रॉक्टर्ड टेस्ट</string>
+    <string name="auth_feature_payments">UPI और कार्ड पेमेंट • ऑफलाइन नोट्स</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">प्रगति</string>
+    <string name="nav_courses">कोर्स</string>
+    <string name="nav_studio">लाइव टेस्ट</string>
+    <string name="nav_community">कम्युनिटी</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">नमस्ते, %1$s</string>
+    <string name="dashboard_offline_banner">ऑफलाइन मोड • सेव किए गए कोर्स और नोट्स उपलब्ध हैं</string>
+    <string name="dashboard_today_goal">आज का अध्ययन लक्ष्य</string>
+    <string name="dashboard_minutes_progress">%1$d / %2$d मिनट</string>
+    <string name="dashboard_streak_days">%1$d दिन की स्ट्रीक</string>
+    <string name="dashboard_total_hours">कुल %1$.1f घंटे</string>
+    <string name="dashboard_tests_done">%1$d टेस्ट</string>
+    <string name="dashboard_focus_timer">फ़ोकस स्टडी टाइमर</string>
+    <string name="dashboard_start_focus">शुरू करें</string>
+    <string name="dashboard_pause_focus">रोकें</string>
+    <string name="dashboard_save_session">सेशन सेव करें</string>
+    <string name="dashboard_reset_timer">रीसेट</string>
+    <string name="dashboard_log_manual">अध्ययन जोड़ें</string>
+    <string name="dashboard_weekly_breakdown">7-दिन की अध्ययन गतिविधि</string>
+    <string name="dashboard_recent_sessions">हाल के अध्ययन सेशन</string>
+    <string name="dashboard_no_sessions">अभी कोई सेशन नहीं है। फ़ोकस टाइमर शुरू करें या अपना पहला सेशन जोड़ें!</string>
+    <string name="dashboard_notes_shortcut">लेक्चर नोट्स</string>
+    <string name="dialog_log_study_title">अध्ययन सेशन लॉग करें</string>
+    <string name="label_course">कोर्स</string>
+    <string name="label_topic">अध्ययन किया गया विषय</string>
+    <string name="label_duration_minutes">अवधि (मिनट)</string>
+    <string name="action_save">सेव करें</string>
+    <string name="action_cancel">रद्द करें</string>
+
+    <!-- Courses & Checkout -->
+    <string name="courses_title">कोर्स और नोट्स</string>
+    <string name="courses_search_hint">कोर्स, विषय या मेंटर खोजें…</string>
+    <string name="filter_all">सभी</string>
+    <string name="filter_free">फ्री</string>
+    <string name="filter_premium">प्रीमियम</string>
+    <string name="filter_enrolled">एनरोल्ड</string>
+    <string name="filter_offline">ऑफलाइन</string>
+    <string name="badge_free">फ्री</string>
+    <string name="badge_enrolled">एनरोल्ड</string>
+    <string name="badge_offline_ready">ऑफलाइन उपलब्ध</string>
+    <string name="action_enroll_free">फ्री जुड़ें</string>
+    <string name="action_unlock_course">₹%1$d में अनलॉक करें</string>
+    <string name="action_open_course">कोर्स खोलें</string>
+    <string name="action_save_offline">ऑफलाइन सेव करें</string>
+    <string name="action_saved_offline">ऑफलाइन सेव है</string>
+    <string name="course_lessons_header">कोर्स लेसन (%1$d)</string>
+    <string name="course_notes_header">कोर्स लेक्चर नोट्स</string>
+    <string name="course_add_note">नोट जोड़ें</string>
+    <string name="course_take_live_test">लाइव वीडियो टेस्ट दें</string>
+    <string name="course_locked_banner">सभी लेसन, नोट्स और ऑफलाइन सुविधा पाने के लिए UPI या क्रेडिट/डेबिट कार्ड से यह प्रीमियम कोर्स अनलॉक करें।</string>
+
+    <!-- Payment Gateway -->
+    <string name="payment_title">प्रीमियम पेमेंट गेटवे</string>
+    <string name="payment_course_summary">कोर्स एक्सेस</string>
+    <string name="payment_method_upi">UPI (GPay, PhonePe, Paytm)</string>
+    <string name="payment_method_card">क्रेडिट / डेबिट कार्ड</string>
+    <string name="payment_upi_id_label">UPI आईडी / VPA</string>
+    <string name="payment_upi_id_hint">example@okaxis</string>
+    <string name="payment_upi_launch_app">UPI ऐप खोलें</string>
+    <string name="payment_card_number">कार्ड नंबर</string>
+    <string name="payment_card_holder">कार्डधारक का नाम</string>
+    <string name="payment_card_expiry">समाप्ति (MM/YY)</string>
+    <string name="payment_card_cvv">CVV</string>
+    <string name="payment_pay_now">₹%1$d सुरक्षित भुगतान करें</string>
+    <string name="payment_processing">भुगतान सत्यापित हो रहा है…</string>
+    <string name="payment_success_msg">भुगतान सफल! कोर्स अब लाइफटाइम और ऑफलाइन उपलब्ध है।</string>
+    <string name="payment_secure_note">सुरक्षित टोकन चेकआउट • कार्ड CVV कभी सेव नहीं होता</string>
+
+    <!-- Live Video Recorder & Live Test -->
+    <string name="studio_title">लाइव वीडियो स्टूडियो और टेस्ट</string>
+    <string name="studio_mode_recorder">वीडियो रिकॉर्डर</string>
+    <string name="studio_mode_live_test">लाइव वीडियो टेस्ट</string>
+    <string name="studio_permission_title">कैमरा और माइक्रोफ़ोन अनुमति</string>
+    <string name="studio_permission_body">लाइव वीडियो रिकॉर्डिंग और लाइव ओरल टेस्ट के लिए King Classes को कैमरा और माइक्रोफ़ोन की अनुमति चाहिए।</string>
+    <string name="studio_grant_permission">कैमरा व माइक अनुमति दें</string>
+    <string name="studio_start_record">रिकॉर्डिंग शुरू करें</string>
+    <string name="studio_stop_record">रोकें और सेव करें</string>
+    <string name="studio_flip_camera">बदलें</string>
+    <string name="studio_recordings_title">सेव किए गए लाइव वीडियो</string>
+    <string name="studio_no_recordings">अभी कोई रिकॉर्डिंग नहीं है। अपना स्टडी वीडियो रिकॉर्ड करने के लिए बटन दबाएं।</string>
+    <string name="studio_test_select_prompt">लाइव टेस्ट चुनें</string>
+    <string name="studio_test_question_progress">प्रश्न %1$d / %2$d</string>
+    <string name="studio_test_submit">लाइव टेस्ट सबमिट करें</string>
+    <string name="studio_test_score_result">स्कोर: %1$d%% • इतिहास में सेव हुआ</string>
+    <string name="studio_recording_live">लाइव REC</string>
+
+    <!-- Lecture Notes -->
+    <string name="notes_title">लेक्चर नोट्स</string>
+    <string name="notes_new_title">नया लेक्चर नोट</string>
+    <string name="notes_field_title">नोट शीर्षक</string>
+    <string name="notes_field_content">विस्तृत लेक्चर नोट्स लिखें…</string>
+    <string name="notes_offline_toggle">ऑफलाइन उपलब्ध रखें</string>
+    <string name="notes_empty">अभी कोई नोट नहीं है। ऑफलाइन नोट जोड़ने के लिए + दबाएं।</string>
+
+    <!-- Community Forum -->
+    <string name="forum_title">कम्युनिटी और मेंटर Q&amp;A</string>
+    <string name="forum_filter_all">सभी</string>
+    <string name="forum_filter_peer">छात्र चर्चा</string>
+    <string name="forum_filter_mentor">मेंटर Q&amp;A</string>
+    <string name="forum_new_post">सवाल पूछें</string>
+    <string name="forum_post_title">प्रश्न या विषय का शीर्षक</string>
+    <string name="forum_post_body">अपना प्रश्न या संदेह लिखें…</string>
+    <string name="forum_reply_hint">अपना उत्तर लिखें…</string>
+    <string name="forum_send_reply">उत्तर भेजें</string>
+    <string name="forum_mentor_badge">मेंटर</string>
+    <string name="forum_empty">अभी कोई चर्चा नहीं है। पहला प्रश्न पूछें!</string>
+
+    <!-- Profile, Badges, Reminders & Settings -->
+    <string name="profile_title">छात्र प्रोफ़ाइल</string>
+    <string name="profile_badges_title">उपलब्धि बैज</string>
+    <string name="profile_reminders_title">व्यक्तिगत अध्ययन रिमाइंडर</string>
+    <string name="profile_reminder_enable">दैनिक अध्ययन रिमाइंडर</string>
+    <string name="profile_reminder_time">रिमाइंडर समय: %1$02d:%2$02d</string>
+    <string name="profile_daily_goal">दैनिक लक्ष्य: %1$d मिनट</string>
+    <string name="profile_test_reminder">टेस्ट रिमाइंडर भेजें</string>
+    <string name="profile_appearance_title">थीम और भाषा</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="language_label">ऐप की भाषा</string>
+    <string name="profile_transactions_title">भुगतान रसीदें</string>
+    <string name="profile_sign_out">साइन आउट</string>
+    <string name="reminder_notification_title">King Classes के साथ पढ़ने का समय हो गया है!</string>
+    <string name="reminder_notification_body">अपनी %1$d-दिन की स्ट्रीक जारी रखें। आज का लक्ष्य: %2$d मिनट।</string>
+
+    <!-- Teacher Join & Owner Course/Address Studio -->
+    <string name="academy_address_title">संस्थान और कोर्स का पता</string>
+    <string name="course_address_label">केंद्र / पता</string>
+    <string name="course_schedule_label">समय</string>
+    <string name="edit_address_action">पता संपादित करें</string>
+    <string name="edit_course_action">कोर्स संशोधित करें</string>
+    <string name="add_course_action">कोर्स जोड़ें</string>
+    <string name="create_course_action">नया कोर्स बनाएं</string>
+
+    <string name="teacher_join_title">शिक्षक के रूप में जुड़ें</string>
+    <string name="teacher_join_subtitle">King Classes में लाइव क्लास लें, छात्रों का मार्गदर्शन करें और बैच चलाएं।</string>
+    <string name="teacher_apply_cta">शिक्षक बनने के लिए आवेदन करें</string>
+    <string name="teacher_edit_cta">शिक्षक आवेदन अपडेट करें</string>
+    <string name="teacher_status_pending">आवेदन समीक्षाधीन है</string>
+    <string name="teacher_status_approved">अनुमोदित शिक्षक मेंटर</string>
+    <string name="teacher_status_rejected">समीक्षा आवश्यक</string>
+    <string name="teacher_field_name">पूरा नाम</string>
+    <string name="teacher_field_phone">फ़ोन / WhatsApp नंबर</string>
+    <string name="teacher_field_subject">विषय विशेषज्ञता</string>
+    <string name="teacher_field_qualification">शैक्षणिक योग्यता</string>
+    <string name="teacher_field_experience">अनुभव (वर्षों में)</string>
+    <string name="teacher_field_address">पसंदीदा केंद्र / शहर का पता</string>
+    <string name="teacher_field_bio">शिक्षण अनुभव और परिचय</string>
+    <string name="teacher_mode_online">ऑनलाइन लाइव</string>
+    <string name="teacher_mode_offline">ऑफलाइन केंद्र</string>
+    <string name="teacher_mode_hybrid">हाइब्रिड</string>
+    <string name="teacher_submit_btn">शिक्षक आवेदन जमा करें</string>
+
+    <string name="owner_studio_title">ओनर कोर्स व पता संशोधन स्टूडियो</string>
+    <string name="owner_studio_subtitle">कोर्स, शुल्क, कोर्स का पता, केंद्र विवरण संशोधित करें और शिक्षक आवेदनों को मंज़ूरी दें।</string>
+    <string name="owner_open_studio_btn">ओनर स्टूडियो खोलें</string>
+    <string name="owner_verified_badge">सत्यापित ओनर</string>
+    <string name="owner_preview_badge">लोकल प्रीव्यू मोड</string>
+    <string name="owner_readonly_note">केवल सत्यापित संस्थान ओनर ही ग्लोबल बदलाव सेव कर सकता है। कृपया ओनर खाते से साइन इन करें या गेस्ट मोड में परीक्षण करें।</string>
+    <string name="owner_tab_address">केंद्र पता</string>
+    <string name="owner_tab_courses">कोर्स संपादन</string>
+    <string name="owner_tab_teachers">शिक्षक आवेदन</string>
+    <string name="owner_institute_name">संस्थान का नाम</string>
+    <string name="owner_primary_address">कोर्स व मुख्य केंद्र पता</string>
+    <string name="owner_city">शहर और राज्य</string>
+    <string name="owner_landmark">लैंडमार्क / कक्ष</string>
+    <string name="owner_timings">कक्षा का समय</string>
+    <string name="owner_phone">सहायता फ़ोन</string>
+    <string name="owner_email">सहायता ईमेल</string>
+    <string name="owner_add_course">+ नया कोर्स जोड़ें</string>
+    <string name="owner_edit_course">कोर्स व पता संशोधित करें</string>
+    <string name="owner_course_title">कोर्स का नाम</string>
+    <string name="owner_course_mentor">शिक्षक / मेंटर का नाम</string>
+    <string name="owner_course_category">विषय श्रेणी</string>
+    <string name="owner_course_price">कोर्स शुल्क (₹, 0 = फ्री)</string>
+    <string name="owner_course_hours">कुल घंटे</string>
+    <string name="owner_course_address">कोर्स / बैच का पता</string>
+    <string name="owner_course_schedule">बैच का समय</string>
+    <string name="owner_course_desc">कोर्स विवरण</string>
+    <string name="owner_course_live_test_title">लाइव टेस्ट शीर्षक</string>
+    <string name="owner_course_live_prompt">लाइव वीडियो मूल्यांकन प्रश्न</string>
+    <string name="course_tier_free">फ्री कोर्स</string>
+    <string name="course_tier_paid">पेड कोर्स</string>
+    <string name="owner_approve_btn">मंज़ूर करें</string>
+    <string name="owner_reject_btn">अस्वीकार करें</string>
+    <string name="owner_reviewer_note">ओनर टिप्पणी (वैकल्पिक)</string>
+    <string name="owner_no_teacher_apps">अभी कोई शिक्षक आवेदन प्राप्त नहीं हुआ है।</string>
+</resources>

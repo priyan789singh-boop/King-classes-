@@ -1,0 +1,262 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated learner profile, study goals, reminder preferences, and earned achievements.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the learner." },
+        "displayName": { "type": "string", "description": "Learner display name." },
+        "email": { "type": "string", "description": "Learner email address (private to owner)." },
+        "dailyGoalMinutes": { "type": "integer", "description": "Daily study goal in minutes." },
+        "reminderHour": { "type": "integer", "description": "Daily reminder hour (0-23)." },
+        "reminderMinute": { "type": "integer", "description": "Daily reminder minute (0-59)." },
+        "reminderEnabled": { "type": "boolean", "description": "Whether personalized study reminders are enabled." },
+        "totalStudyMinutes": { "type": "integer", "description": "Cumulative study minutes logged." },
+        "currentStreakDays": { "type": "integer", "description": "Current active daily study streak." },
+        "completedTestsCount": { "type": "integer", "description": "Total live video and quiz tests completed." },
+        "unlockedBadges": { "type": "array", "description": "List of earned achievement badge IDs." },
+        "premiumMember": { "type": "boolean", "description": "Whether learner holds premium status." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp when created." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp when updated." }
+      },
+      "required": ["userId", "displayName", "dailyGoalMinutes", "reminderHour", "reminderMinute", "reminderEnabled", "totalStudyMinutes", "currentStreakDays", "completedTestsCount", "unlockedBadges", "premiumMember", "createdAt", "updatedAt"]
+    },
+    "StudySession": {
+      "title": "StudySession",
+      "description": "Logged daily study session for tracking progress and focus streaks.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "courseId": { "type": "string" },
+        "courseTitle": { "type": "string" },
+        "topic": { "type": "string" },
+        "durationMinutes": { "type": "integer" },
+        "dateKey": { "type": "string", "description": "YYYY-MM-DD local study date key." },
+        "sessionType": { "type": "string", "enum": ["FOCUS", "VIDEO_LESSON", "LIVE_TEST", "MANUAL"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "courseId", "courseTitle", "topic", "durationMinutes", "dateKey", "sessionType", "createdAt", "updatedAt"]
+    },
+    "LectureNote": {
+      "title": "LectureNote",
+      "description": "Course lecture note with offline availability and bookmark flags.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "courseId": { "type": "string" },
+        "courseTitle": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "offlineSaved": { "type": "boolean" },
+        "bookmarked": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "courseId", "courseTitle", "title", "content", "offlineSaved", "bookmarked", "createdAt", "updatedAt"]
+    },
+    "CourseEnrollment": {
+      "title": "CourseEnrollment",
+      "description": "User enrollment record for free or paid courses with progress and offline state.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "courseId": { "type": "string" },
+        "courseTitle": { "type": "string" },
+        "accessTier": { "type": "string", "enum": ["FREE", "PAID"] },
+        "paymentMethod": { "type": "string", "enum": ["FREE", "UPI", "CARD"] },
+        "transactionRef": { "type": "string" },
+        "amountPaidInr": { "type": "integer" },
+        "progressPercent": { "type": "integer" },
+        "completedLessonIds": { "type": "array" },
+        "offlineDownloaded": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "courseId", "courseTitle", "accessTier", "paymentMethod", "transactionRef", "amountPaidInr", "progressPercent", "completedLessonIds", "offlineDownloaded", "createdAt", "updatedAt"]
+    },
+    "PaymentTransaction": {
+      "title": "PaymentTransaction",
+      "description": "Immutable payment transaction receipt for UPI or Credit/Debit Card purchases.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "courseId": { "type": "string" },
+        "courseTitle": { "type": "string" },
+        "amountInr": { "type": "integer" },
+        "method": { "type": "string", "enum": ["UPI", "CARD"] },
+        "maskedInstrument": { "type": "string" },
+        "status": { "type": "string", "enum": ["SUCCESS"] },
+        "referenceCode": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "courseId", "courseTitle", "amountInr", "method", "maskedInstrument", "status", "referenceCode", "createdAt", "updatedAt"]
+    },
+    "TestAttempt": {
+      "title": "TestAttempt",
+      "description": "Completed live video test or assessment attempt.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "courseId": { "type": "string" },
+        "courseTitle": { "type": "string" },
+        "testTitle": { "type": "string" },
+        "scorePercent": { "type": "integer" },
+        "durationSeconds": { "type": "integer" },
+        "videoRecorded": { "type": "boolean" },
+        "localVideoPath": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "courseId", "courseTitle", "testTitle", "scorePercent", "durationSeconds", "videoRecorded", "localVideoPath", "createdAt", "updatedAt"]
+    },
+    "ForumPost": {
+      "title": "ForumPost",
+      "description": "Community peer discussion or mentor Q&A post.",
+      "type": "object",
+      "properties": {
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "category": { "type": "string", "enum": ["PEER", "MENTOR_QA"] },
+        "courseTag": { "type": "string" },
+        "title": { "type": "string" },
+        "body": { "type": "string" },
+        "replyCount": { "type": "integer" },
+        "upvoteCount": { "type": "integer" },
+        "upvotedBy": { "type": "array" },
+        "resolved": { "type": "boolean" },
+        "visibility": { "type": "string", "enum": ["PUBLIC"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorId", "authorName", "category", "courseTag", "title", "body", "replyCount", "upvoteCount", "upvotedBy", "resolved", "visibility", "createdAt", "updatedAt"]
+    },
+    "ForumReply": {
+      "title": "ForumReply",
+      "description": "Reply to a community forum post.",
+      "type": "object",
+      "properties": {
+        "postId": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "mentorReply": { "type": "boolean" },
+        "body": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["postId", "authorId", "authorName", "mentorReply", "body", "visibility", "createdAt", "updatedAt"]
+    },
+    "CourseConfig": {
+      "title": "CourseConfig",
+      "description": "Owner-editable course catalog item including address, schedule, pricing, and live test metadata.",
+      "type": "object",
+      "properties": {
+        "courseId": { "type": "string" },
+        "title": { "type": "string" },
+        "mentorName": { "type": "string" },
+        "category": { "type": "string" },
+        "priceInr": { "type": "integer" },
+        "totalHours": { "type": "integer" },
+        "courseAddress": { "type": "string" },
+        "scheduleLabel": { "type": "string" },
+        "description": { "type": "string" },
+        "liveTestTitle": { "type": "string" },
+        "liveVideoPrompt": { "type": "string" },
+        "updatedBy": { "type": "string" },
+        "visibility": { "type": "string", "enum": ["PUBLIC"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["courseId", "title", "mentorName", "category", "priceInr", "totalHours", "courseAddress", "scheduleLabel", "description", "liveTestTitle", "liveVideoPrompt", "updatedBy", "visibility", "createdAt", "updatedAt"]
+    },
+    "AcademySettings": {
+      "title": "AcademySettings",
+      "description": "Owner-managed institute and course center address, timings, and contact details.",
+      "type": "object",
+      "properties": {
+        "instituteName": { "type": "string" },
+        "primaryAddress": { "type": "string" },
+        "city": { "type": "string" },
+        "landmark": { "type": "string" },
+        "timings": { "type": "string" },
+        "supportPhone": { "type": "string" },
+        "supportEmail": { "type": "string" },
+        "updatedBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["instituteName", "primaryAddress", "city", "landmark", "timings", "supportPhone", "supportEmail", "updatedBy", "createdAt", "updatedAt"]
+    },
+    "TeacherApplication": {
+      "title": "TeacherApplication",
+      "description": "Faculty/teacher onboarding application submitted by educators and reviewed by the institute owner.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "fullName": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "subjectExpertise": { "type": "string" },
+        "qualification": { "type": "string" },
+        "experienceYears": { "type": "integer" },
+        "preferredCenterAddress": { "type": "string" },
+        "teachingMode": { "type": "string", "enum": ["ONLINE", "OFFLINE", "HYBRID"] },
+        "bio": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "APPROVED", "REJECTED"] },
+        "reviewerNote": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "fullName", "email", "phone", "subjectExpertise", "qualification", "experienceYears", "preferredCenterAddress", "teachingMode", "bio", "status", "reviewerNote", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile, goals, reminders, and achievements."
+    },
+    "/users/{userId}/study_sessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/StudySession" },
+      "description": "User daily study session logs."
+    },
+    "/users/{userId}/lecture_notes/{noteId}": {
+      "schema": { "$ref": "#/entities/LectureNote" },
+      "description": "User lecture notes with offline flag."
+    },
+    "/users/{userId}/enrollments/{courseId}": {
+      "schema": { "$ref": "#/entities/CourseEnrollment" },
+      "description": "Course enrollment and progress tracking."
+    },
+    "/users/{userId}/payment_transactions/{txId}": {
+      "schema": { "$ref": "#/entities/PaymentTransaction" },
+      "description": "Immutable UPI and card payment receipts."
+    },
+    "/users/{userId}/test_attempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/TestAttempt" },
+      "description": "Live video and quiz test attempts."
+    },
+    "/forum_posts/{postId}": {
+      "schema": { "$ref": "#/entities/ForumPost" },
+      "description": "Community peer discussions and mentor Q&A posts."
+    },
+    "/forum_posts/{postId}/replies/{replyId}": {
+      "schema": { "$ref": "#/entities/ForumReply" },
+      "description": "Replies under a community forum post."
+    },
+    "/courses/{courseId}": {
+      "schema": { "$ref": "#/entities/CourseConfig" },
+      "description": "Owner-editable course catalog entries and batch addresses."
+    },
+    "/academy_settings/{settingId}": {
+      "schema": { "$ref": "#/entities/AcademySettings" },
+      "description": "Owner-managed institute center address and contact settings."
+    },
+    "/teacher_applications/{applicantId}": {
+      "schema": { "$ref": "#/entities/TeacherApplication" },
+      "description": "Teacher onboarding applications reviewed by the owner."
+    }
+  }
+}

@@ -1,0 +1,208 @@
+<resources>
+    <string name="app_name">King Classes</string>
+    <string name="app_tagline">Domina cada meta de estudio con pruebas en video en vivo, notas sin conexión y Q&amp;A con mentores</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_title">Bienvenido a King Classes</string>
+    <string name="auth_welcome_subtitle">Controla tu progreso diario, accede a cursos gratuitos y premium, graba pruebas en vivo y estudia sin conexión.</string>
+    <string name="auth_google_button">Iniciar sesión con Google</string>
+    <string name="auth_guest_button">Continuar como invitado</string>
+    <string name="guest_mode_badge">Modo invitado • Solo local</string>
+    <string name="guest_sync_cta">Inicia sesión con Google para sincronizar</string>
+    <string name="guest_forum_notice">Estás navegando como invitado. Inicia sesión con Google para publicar o responder en el foro.</string>
+    <string name="auth_signing_in">Iniciando sesión…</string>
+    <string name="auth_feature_tracker">Rastreador diario y temporizador de enfoque</string>
+    <string name="auth_feature_video">Grabadora de video en vivo y exámenes</string>
+    <string name="auth_feature_payments">Pago UPI y tarjeta • Notas sin conexión</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Progreso</string>
+    <string name="nav_courses">Cursos</string>
+    <string name="nav_studio">En vivo</string>
+    <string name="nav_community">Foro</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Hola, %1$s</string>
+    <string name="dashboard_offline_banner">Modo sin conexión • Cursos y notas guardados listos</string>
+    <string name="dashboard_today_goal">Meta de estudio de hoy</string>
+    <string name="dashboard_minutes_progress">%1$d / %2$d min</string>
+    <string name="dashboard_streak_days">Racha de %1$d días</string>
+    <string name="dashboard_total_hours">%1$.1f hrs en total</string>
+    <string name="dashboard_tests_done">%1$d pruebas</string>
+    <string name="dashboard_focus_timer">Temporizador de enfoque</string>
+    <string name="dashboard_start_focus">Iniciar</string>
+    <string name="dashboard_pause_focus">Pausar</string>
+    <string name="dashboard_save_session">Guardar sesión</string>
+    <string name="dashboard_reset_timer">Reiniciar</string>
+    <string name="dashboard_log_manual">Registrar</string>
+    <string name="dashboard_weekly_breakdown">Actividad de 7 días</string>
+    <string name="dashboard_recent_sessions">Sesiones recientes</string>
+    <string name="dashboard_no_sessions">Aún no hay sesiones. ¡Inicia el temporizador o registra tu estudio!</string>
+    <string name="dashboard_notes_shortcut">Notas de clase</string>
+    <string name="dialog_log_study_title">Registrar sesión de estudio</string>
+    <string name="label_course">Curso</string>
+    <string name="label_topic">Tema estudiado</string>
+    <string name="label_duration_minutes">Duración (minutos)</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- Courses & Checkout -->
+    <string name="courses_title">Cursos y notas</string>
+    <string name="courses_search_hint">Buscar cursos, temas, mentores…</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_free">Gratis</string>
+    <string name="filter_premium">Premium</string>
+    <string name="filter_enrolled">Inscrito</string>
+    <string name="filter_offline">Sin conexión</string>
+    <string name="badge_free">GRATIS</string>
+    <string name="badge_enrolled">INSCRITO</string>
+    <string name="badge_offline_ready">SIN CONEXIÓN</string>
+    <string name="action_enroll_free">Inscribirse gratis</string>
+    <string name="action_unlock_course">Desbloquear por ₹%1$d</string>
+    <string name="action_open_course">Abrir curso</string>
+    <string name="action_save_offline">Guardar sin conexión</string>
+    <string name="action_saved_offline">Guardado sin conexión</string>
+    <string name="course_lessons_header">Lecciones del curso (%1$d)</string>
+    <string name="course_notes_header">Notas del curso</string>
+    <string name="course_add_note">Agregar nota</string>
+    <string name="course_take_live_test">Hacer prueba en vivo</string>
+    <string name="course_locked_banner">Desbloquea este curso premium con UPI o tarjeta para acceder a todas las lecciones, notas y modo sin conexión.</string>
+
+    <!-- Payment Gateway -->
+    <string name="payment_title">Pasarela de pago</string>
+    <string name="payment_course_summary">Acceso al curso</string>
+    <string name="payment_method_upi">UPI (GPay, PhonePe, Paytm)</string>
+    <string name="payment_method_card">Tarjeta de crédito / débito</string>
+    <string name="payment_upi_id_label">ID de UPI / VPA</string>
+    <string name="payment_upi_id_hint">ejemplo@okaxis</string>
+    <string name="payment_upi_launch_app">Abrir app UPI</string>
+    <string name="payment_card_number">Número de tarjeta</string>
+    <string name="payment_card_holder">Titular de la tarjeta</string>
+    <string name="payment_card_expiry">Vencimiento (MM/AA)</string>
+    <string name="payment_card_cvv">CVV</string>
+    <string name="payment_pay_now">Pagar ₹%1$d de forma segura</string>
+    <string name="payment_processing">Verificando pago…</string>
+    <string name="payment_success_msg">¡Pago verificado! Curso desbloqueado de por vida y sin conexión.</string>
+    <string name="payment_secure_note">Pago tokenizado • Nunca se guarda el CVV</string>
+
+    <!-- Live Video Recorder & Live Test -->
+    <string name="studio_title">Estudio y prueba en vivo</string>
+    <string name="studio_mode_recorder">Grabadora</string>
+    <string name="studio_mode_live_test">Prueba en vivo</string>
+    <string name="studio_permission_title">Acceso a cámara y micrófono</string>
+    <string name="studio_permission_body">King Classes necesita permisos de cámara y micrófono para grabar videos de estudio y pruebas orales en vivo.</string>
+    <string name="studio_grant_permission">Permitir cámara y micrófono</string>
+    <string name="studio_start_record">Grabar</string>
+    <string name="studio_stop_record">Detener y guardar</string>
+    <string name="studio_flip_camera">Cambiar</string>
+    <string name="studio_recordings_title">Grabaciones guardadas</string>
+    <string name="studio_no_recordings">Aún no hay videos grabados. Pulsa Grabar para capturar tu presentación.</string>
+    <string name="studio_test_select_prompt">Seleccionar evaluación en vivo</string>
+    <string name="studio_test_question_progress">Pregunta %1$d de %2$d</string>
+    <string name="studio_test_submit">Enviar prueba en vivo</string>
+    <string name="studio_test_score_result">Puntuación: %1$d%% • Guardado en historial</string>
+    <string name="studio_recording_live">EN VIVO</string>
+
+    <!-- Lecture Notes -->
+    <string name="notes_title">Notas de clase</string>
+    <string name="notes_new_title">Nueva nota</string>
+    <string name="notes_field_title">Título de la nota</string>
+    <string name="notes_field_content">Escribe apuntes detallados…</string>
+    <string name="notes_offline_toggle">Disponible sin conexión</string>
+    <string name="notes_empty">Aún no hay notas. Pulsa + para crear apuntes sin conexión.</string>
+
+    <!-- Community Forum -->
+    <string name="forum_title">Comunidad y Q&amp;A con mentores</string>
+    <string name="forum_filter_all">Todos</string>
+    <string name="forum_filter_peer">Debate</string>
+    <string name="forum_filter_mentor">Q&amp;A Mentor</string>
+    <string name="forum_new_post">Preguntar</string>
+    <string name="forum_post_title">Título de la pregunta o tema</string>
+    <string name="forum_post_body">Comparte tu duda o aporte…</string>
+    <string name="forum_reply_hint">Escribe una respuesta útil…</string>
+    <string name="forum_send_reply">Responder</string>
+    <string name="forum_mentor_badge">MENTOR</string>
+    <string name="forum_empty">Aún no hay debates. ¡Haz la primera pregunta!</string>
+
+    <!-- Profile, Badges, Reminders & Settings -->
+    <string name="profile_title">Perfil del estudiante</string>
+    <string name="profile_badges_title">Insignias de logro</string>
+    <string name="profile_reminders_title">Recordatorios de estudio</string>
+    <string name="profile_reminder_enable">Recordatorio diario</string>
+    <string name="profile_reminder_time">Hora del recordatorio: %1$02d:%2$02d</string>
+    <string name="profile_daily_goal">Meta diaria: %1$d min</string>
+    <string name="profile_test_reminder">Probar recordatorio</string>
+    <string name="profile_appearance_title">Apariencia e idioma</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="language_label">Idioma de la app</string>
+    <string name="profile_transactions_title">Recibos de pago</string>
+    <string name="profile_sign_out">Cerrar sesión</string>
+    <string name="reminder_notification_title">¡Hora de estudiar con King Classes!</string>
+    <string name="reminder_notification_body">Mantén tu racha de %1$d días. Meta de hoy: %2$d minutos.</string>
+
+    <!-- Teacher Join & Owner Course/Address Studio -->
+    <string name="academy_address_title">Centro y dirección del curso</string>
+    <string name="course_address_label">Centro / Dirección</string>
+    <string name="course_schedule_label">Horario</string>
+    <string name="edit_address_action">Editar dirección</string>
+    <string name="edit_course_action">Editar curso</string>
+    <string name="add_course_action">Añadir curso</string>
+    <string name="create_course_action">Crear curso</string>
+
+    <string name="teacher_join_title">Únete como profesor</string>
+    <string name="teacher_join_subtitle">Enseña clases en vivo, guía estudiantes y dirige grupos en King Classes.</string>
+    <string name="teacher_apply_cta">Postularse como profesor</string>
+    <string name="teacher_edit_cta">Actualizar solicitud</string>
+    <string name="teacher_status_pending">Solicitud en revisión</string>
+    <string name="teacher_status_approved">Profesor verificado</string>
+    <string name="teacher_status_rejected">Requiere revisión</string>
+    <string name="teacher_field_name">Nombre completo</string>
+    <string name="teacher_field_phone">Teléfono / WhatsApp</string>
+    <string name="teacher_field_subject">Especialidad</string>
+    <string name="teacher_field_qualification">Título académico</string>
+    <string name="teacher_field_experience">Experiencia (años)</string>
+    <string name="teacher_field_address">Dirección o sede preferida</string>
+    <string name="teacher_field_bio">Experiencia docente y biografía</string>
+    <string name="teacher_mode_online">En vivo online</string>
+    <string name="teacher_mode_offline">Presencial</string>
+    <string name="teacher_mode_hybrid">Híbrido</string>
+    <string name="teacher_submit_btn">Enviar solicitud docente</string>
+
+    <string name="owner_studio_title">Estudio del propietario (Cursos y dirección)</string>
+    <string name="owner_studio_subtitle">Edita cursos, precios, dirección del centro y revisa solicitudes docentes.</string>
+    <string name="owner_open_studio_btn">Abrir estudio del propietario</string>
+    <string name="owner_verified_badge">Propietario verificado</string>
+    <string name="owner_preview_badge">Vista previa local</string>
+    <string name="owner_readonly_note">Solo el propietario verificado puede publicar cambios globales.</string>
+    <string name="owner_tab_address">Dirección</string>
+    <string name="owner_tab_courses">Cursos</string>
+    <string name="owner_tab_teachers">Profesores</string>
+    <string name="owner_institute_name">Nombre del instituto</string>
+    <string name="owner_primary_address">Dirección principal</string>
+    <string name="owner_city">Ciudad y estado</string>
+    <string name="owner_landmark">Referencia / Aula</string>
+    <string name="owner_timings">Horarios</string>
+    <string name="owner_phone">Teléfono de soporte</string>
+    <string name="owner_email">Correo de soporte</string>
+    <string name="owner_add_course">+ Nuevo curso</string>
+    <string name="owner_edit_course">Editar curso y dirección</string>
+    <string name="owner_course_title">Título del curso</string>
+    <string name="owner_course_mentor">Nombre del profesor</string>
+    <string name="owner_course_category">Categoría</string>
+    <string name="owner_course_price">Precio (₹, 0 = Gratis)</string>
+    <string name="owner_course_hours">Duración (horas)</string>
+    <string name="owner_course_address">Dirección del curso</string>
+    <string name="owner_course_schedule">Horario del grupo</string>
+    <string name="owner_course_desc">Descripción del curso</string>
+    <string name="owner_course_live_test_title">Título de prueba en vivo</string>
+    <string name="owner_course_live_prompt">Indicador de evaluación en vivo</string>
+    <string name="course_tier_free">Curso gratis</string>
+    <string name="course_tier_paid">Curso de pago</string>
+    <string name="owner_approve_btn">Aprobar</string>
+    <string name="owner_reject_btn">Rechazar</string>
+    <string name="owner_reviewer_note">Nota del propietario (opcional)</string>
+    <string name="owner_no_teacher_apps">Aún no hay solicitudes docentes.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "King Classes",
+  "description": "King Classes daily study tracker with paid and free courses, live video recording and tests, UPI and card checkout, offline lecture notes, achievement badges, reminders, and community Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

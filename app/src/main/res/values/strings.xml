@@ -1,0 +1,208 @@
+<resources>
+    <string name="app_name">King Classes</string>
+    <string name="app_tagline">Master every study goal with live video tests, offline notes &amp; mentor Q&amp;A</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_title">Welcome to King Classes</string>
+    <string name="auth_welcome_subtitle">Track daily study streaks, enroll in free &amp; premium courses, record live video tests, and learn offline.</string>
+    <string name="auth_google_button">Sign in with Google</string>
+    <string name="auth_guest_button">Continue as Guest</string>
+    <string name="guest_mode_badge">Guest Mode • Local Only</string>
+    <string name="guest_sync_cta">Sign in with Google to Sync</string>
+    <string name="guest_forum_notice">You are browsing as a Guest. Sign in with Google to post or reply in the community forum.</string>
+    <string name="auth_signing_in">Signing in…</string>
+    <string name="auth_feature_tracker">Daily Study Tracker &amp; Focus Timer</string>
+    <string name="auth_feature_video">Live Video Recorder &amp; Proctored Tests</string>
+    <string name="auth_feature_payments">UPI &amp; Card Checkout • Offline Notes</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Progress</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_studio">Live Test</string>
+    <string name="nav_community">Forum</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Hello, %1$s</string>
+    <string name="dashboard_offline_banner">Offline Mode • Saved courses &amp; notes ready</string>
+    <string name="dashboard_today_goal">Today\'s Study Goal</string>
+    <string name="dashboard_minutes_progress">%1$d / %2$d min</string>
+    <string name="dashboard_streak_days">%1$d day streak</string>
+    <string name="dashboard_total_hours">%1$.1f hrs total</string>
+    <string name="dashboard_tests_done">%1$d tests</string>
+    <string name="dashboard_focus_timer">Focus Study Timer</string>
+    <string name="dashboard_start_focus">Start Focus</string>
+    <string name="dashboard_pause_focus">Pause</string>
+    <string name="dashboard_save_session">Save Session</string>
+    <string name="dashboard_reset_timer">Reset</string>
+    <string name="dashboard_log_manual">Log Study</string>
+    <string name="dashboard_weekly_breakdown">7-Day Study Activity</string>
+    <string name="dashboard_recent_sessions">Recent Study Sessions</string>
+    <string name="dashboard_no_sessions">No study sessions yet. Start the focus timer or log your first session!</string>
+    <string name="dashboard_notes_shortcut">Lecture Notes</string>
+    <string name="dialog_log_study_title">Log Study Session</string>
+    <string name="label_course">Course</string>
+    <string name="label_topic">Topic studied</string>
+    <string name="label_duration_minutes">Duration (minutes)</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Courses & Checkout -->
+    <string name="courses_title">Courses &amp; Notes</string>
+    <string name="courses_search_hint">Search courses, topics, mentors…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_free">Free</string>
+    <string name="filter_premium">Premium</string>
+    <string name="filter_enrolled">Enrolled</string>
+    <string name="filter_offline">Offline</string>
+    <string name="badge_free">FREE</string>
+    <string name="badge_enrolled">ENROLLED</string>
+    <string name="badge_offline_ready">OFFLINE READY</string>
+    <string name="action_enroll_free">Enroll Free</string>
+    <string name="action_unlock_course">Unlock for ₹%1$d</string>
+    <string name="action_open_course">Open Course</string>
+    <string name="action_save_offline">Save Offline</string>
+    <string name="action_saved_offline">Saved Offline</string>
+    <string name="course_lessons_header">Course Lessons (%1$d)</string>
+    <string name="course_notes_header">Course Lecture Notes</string>
+    <string name="course_add_note">Add Note</string>
+    <string name="course_take_live_test">Take Live Video Test</string>
+    <string name="course_locked_banner">Unlock this premium course via UPI or Credit/Debit Card to access all lessons, notes, and offline mode.</string>
+
+    <!-- Payment Gateway -->
+    <string name="payment_title">Premium Checkout</string>
+    <string name="payment_course_summary">Course Access</string>
+    <string name="payment_method_upi">UPI (GPay, PhonePe, Paytm)</string>
+    <string name="payment_method_card">Credit / Debit Card</string>
+    <string name="payment_upi_id_label">UPI ID / VPA</string>
+    <string name="payment_upi_id_hint">example@okaxis</string>
+    <string name="payment_upi_launch_app">Open UPI App</string>
+    <string name="payment_card_number">Card Number</string>
+    <string name="payment_card_holder">Cardholder Name</string>
+    <string name="payment_card_expiry">Expiry (MM/YY)</string>
+    <string name="payment_card_cvv">CVV</string>
+    <string name="payment_pay_now">Pay ₹%1$d Securely</string>
+    <string name="payment_processing">Verifying Payment…</string>
+    <string name="payment_success_msg">Payment verified! Course unlocked for lifetime &amp; offline access.</string>
+    <string name="payment_secure_note">Tokenized checkout • Card CVV is never stored</string>
+
+    <!-- Live Video Recorder & Live Test -->
+    <string name="studio_title">Live Video Studio &amp; Test</string>
+    <string name="studio_mode_recorder">Video Recorder</string>
+    <string name="studio_mode_live_test">Live Video Test</string>
+    <string name="studio_permission_title">Camera &amp; Microphone Access</string>
+    <string name="studio_permission_body">King Classes needs camera and microphone permissions to record live study videos and proctored oral tests.</string>
+    <string name="studio_grant_permission">Allow Camera &amp; Mic</string>
+    <string name="studio_start_record">Start Recording</string>
+    <string name="studio_stop_record">Stop &amp; Save</string>
+    <string name="studio_flip_camera">Flip</string>
+    <string name="studio_recordings_title">Saved Live Recordings</string>
+    <string name="studio_no_recordings">No recorded videos yet. Tap Start Recording to capture your study presentation.</string>
+    <string name="studio_test_select_prompt">Select Live Test Assessment</string>
+    <string name="studio_test_question_progress">Question %1$d of %2$d</string>
+    <string name="studio_test_submit">Submit Live Test</string>
+    <string name="studio_test_score_result">Score: %1$d%% • Saved to Study History</string>
+    <string name="studio_recording_live">LIVE REC</string>
+
+    <!-- Lecture Notes -->
+    <string name="notes_title">Lecture Notes</string>
+    <string name="notes_new_title">New Lecture Note</string>
+    <string name="notes_field_title">Note Title</string>
+    <string name="notes_field_content">Write detailed lecture notes…</string>
+    <string name="notes_offline_toggle">Available Offline</string>
+    <string name="notes_empty">No lecture notes yet. Tap + to create offline-ready study notes.</string>
+
+    <!-- Community Forum -->
+    <string name="forum_title">Community &amp; Mentor Q&amp;A</string>
+    <string name="forum_filter_all">All</string>
+    <string name="forum_filter_peer">Peer Discussion</string>
+    <string name="forum_filter_mentor">Mentor Q&amp;A</string>
+    <string name="forum_new_post">Ask / Discuss</string>
+    <string name="forum_post_title">Question or Topic Title</string>
+    <string name="forum_post_body">Share your question, notes, or doubt…</string>
+    <string name="forum_reply_hint">Write a helpful reply…</string>
+    <string name="forum_send_reply">Reply</string>
+    <string name="forum_mentor_badge">MENTOR</string>
+    <string name="forum_empty">No discussions yet. Start a peer discussion or ask a mentor!</string>
+
+    <!-- Profile, Badges, Reminders & Settings -->
+    <string name="profile_title">Learner Profile</string>
+    <string name="profile_badges_title">Achievement Badges</string>
+    <string name="profile_reminders_title">Personalized Study Reminders</string>
+    <string name="profile_reminder_enable">Daily Study Reminder</string>
+    <string name="profile_reminder_time">Reminder Time: %1$02d:%2$02d</string>
+    <string name="profile_daily_goal">Daily Study Target: %1$d min</string>
+    <string name="profile_test_reminder">Send Test Reminder</string>
+    <string name="profile_appearance_title">Appearance &amp; Language</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_label">App Language</string>
+    <string name="profile_transactions_title">Payment Receipts</string>
+    <string name="profile_sign_out">Sign Out</string>
+    <string name="reminder_notification_title">Time to study with King Classes!</string>
+    <string name="reminder_notification_body">Keep your %1$d-day streak alive. Today\'s goal: %2$d minutes.</string>
+
+    <!-- Teacher Join & Owner Course/Address Studio -->
+    <string name="academy_address_title">Study Center &amp; Course Address</string>
+    <string name="course_address_label">Center / Address</string>
+    <string name="course_schedule_label">Schedule</string>
+    <string name="edit_address_action">Edit Address</string>
+    <string name="edit_course_action">Edit Course</string>
+    <string name="add_course_action">Add Course</string>
+    <string name="create_course_action">Create Course</string>
+
+    <string name="teacher_join_title">Join as a Teacher</string>
+    <string name="teacher_join_subtitle">Teach live classes, mentor learners, and host batches at King Classes.</string>
+    <string name="teacher_apply_cta">Apply to Join Faculty</string>
+    <string name="teacher_edit_cta">Update Teacher Application</string>
+    <string name="teacher_status_pending">Application Pending Review</string>
+    <string name="teacher_status_approved">Approved Faculty Mentor</string>
+    <string name="teacher_status_rejected">Review Needed</string>
+    <string name="teacher_field_name">Full Name</string>
+    <string name="teacher_field_phone">Phone / WhatsApp</string>
+    <string name="teacher_field_subject">Subject Expertise</string>
+    <string name="teacher_field_qualification">Qualification</string>
+    <string name="teacher_field_experience">Experience (Years)</string>
+    <string name="teacher_field_address">Preferred Center / City Address</string>
+    <string name="teacher_field_bio">Teaching Experience &amp; Bio</string>
+    <string name="teacher_mode_online">Online Live</string>
+    <string name="teacher_mode_offline">Offline Center</string>
+    <string name="teacher_mode_hybrid">Hybrid</string>
+    <string name="teacher_submit_btn">Submit Teacher Application</string>
+
+    <string name="owner_studio_title">Owner Course &amp; Address Studio</string>
+    <string name="owner_studio_subtitle">Modify courses, batch fees, course addresses, center details, and review teacher applications.</string>
+    <string name="owner_open_studio_btn">Open Owner Studio</string>
+    <string name="owner_verified_badge">Verified Owner</string>
+    <string name="owner_preview_badge">Local Preview Mode</string>
+    <string name="owner_readonly_note">Only the verified institute owner can publish global changes. Sign in with the owner account or test locally in Guest Mode.</string>
+    <string name="owner_tab_address">Address</string>
+    <string name="owner_tab_courses">Courses</string>
+    <string name="owner_tab_teachers">Teachers</string>
+    <string name="owner_institute_name">Institute Name</string>
+    <string name="owner_primary_address">Course &amp; Center Address</string>
+    <string name="owner_city">City &amp; State</string>
+    <string name="owner_landmark">Landmark / Room</string>
+    <string name="owner_timings">Class Timings</string>
+    <string name="owner_phone">Support Phone</string>
+    <string name="owner_email">Support Email</string>
+    <string name="owner_add_course">+ Add New Course</string>
+    <string name="owner_edit_course">Edit Course &amp; Address</string>
+    <string name="owner_course_title">Course Title</string>
+    <string name="owner_course_mentor">Teacher / Mentor Name</string>
+    <string name="owner_course_category">Subject Category</string>
+    <string name="owner_course_price">Course Price (₹, 0 = Free)</string>
+    <string name="owner_course_hours">Duration (Hours)</string>
+    <string name="owner_course_address">Course / Batch Address</string>
+    <string name="owner_course_schedule">Batch Schedule</string>
+    <string name="owner_course_desc">Course Description</string>
+    <string name="owner_course_live_test_title">Live Test Title</string>
+    <string name="owner_course_live_prompt">Live Video Assessment Prompt</string>
+    <string name="course_tier_free">Free Course</string>
+    <string name="course_tier_paid">Paid Course</string>
+    <string name="owner_approve_btn">Approve</string>
+    <string name="owner_reject_btn">Decline</string>
+    <string name="owner_reviewer_note">Owner Note (Optional)</string>
+    <string name="owner_no_teacher_apps">No teacher applications submitted yet.</string>
+</resources>
